@@ -1,0 +1,1338 @@
+{
+  "label": "SYNTHETIC VALIDATION \u2014 computer-generated worlds; not real-bank accuracy.",
+  "evaluated_at": "2026-10-07T04:57:08Z",
+  "command": "python ml/train_all.py",
+  "artefacts": "artefacts trained by this run",
+  "seed": 20261006,
+  "test_worlds": "world indices 120..149 (split by world)",
+  "families": [
+    "rules",
+    "random_forest",
+    "gnn",
+    "early_warning",
+    "drift",
+    "pattern_memory"
+  ],
+  "note": "Six families exist in the synthetic worlds. RingWatch and the (SIMULATED) external registry are live-only and cannot be validated here; in the live rule they count as mule-evidence families.",
+  "roles": {
+    "v2.0_any_2_families": {
+      "accuracy_by_true_role": {
+        "coordinator": 1.0,
+        "collector": 0.104,
+        "distributor": 0.625,
+        "entry": 0.857,
+        "exit": 0.493
+      },
+      "correct_of_mules_with_true_role": {
+        "correct": 110,
+        "of": 252
+      },
+      "mules_with_any_role": {
+        "assigned": 241,
+        "of": 310
+      },
+      "false_role_assignments": {
+        "total": 205,
+        "by_persona": {
+          "customer": {
+            "flagged": 79,
+            "of": 7485
+          },
+          "landlord": {
+            "flagged": 0,
+            "of": 147
+          },
+          "merchant": {
+            "flagged": 67,
+            "of": 656
+          },
+          "organiser": {
+            "flagged": 4,
+            "of": 19
+          },
+          "payroll": {
+            "flagged": 4,
+            "of": 84
+          },
+          "trader": {
+            "flagged": 51,
+            "of": 470
+          }
+        },
+        "by_subgroup": {
+          "victim": {
+            "flagged": 12,
+            "of": 187
+          },
+          "salary_in_window": {
+            "flagged": 10,
+            "of": 892
+          },
+          "salary_and_large_payment": {
+            "flagged": 9,
+            "of": 33
+          }
+        }
+      },
+      "confusion": {
+        "exit": {
+          "coordinator": 12,
+          "collector": 8,
+          "unclassified": 39,
+          "exit": 67,
+          "distributor": 10
+        },
+        "collector": {
+          "exit": 2,
+          "unclassified": 10,
+          "entry": 34,
+          "collector": 7,
+          "coordinator": 13,
+          "distributor": 1
+        },
+        "entry": {
+          "entry": 6,
+          "unclassified": 1
+        },
+        "distributor": {
+          "distributor": 20,
+          "coordinator": 9,
+          "unclassified": 3
+        },
+        "coordinator": {
+          "coordinator": 10
+        }
+      }
+    },
+    "v2.1_mule_evidence_gate": {
+      "accuracy_by_true_role": {
+        "coordinator": 1.0,
+        "collector": 0.104,
+        "distributor": 0.625,
+        "entry": 0.857,
+        "exit": 0.493
+      },
+      "correct_of_mules_with_true_role": {
+        "correct": 110,
+        "of": 252
+      },
+      "mules_with_any_role": {
+        "assigned": 240,
+        "of": 310
+      },
+      "false_role_assignments": {
+        "total": 35,
+        "by_persona": {
+          "customer": {
+            "flagged": 28,
+            "of": 7485
+          },
+          "landlord": {
+            "flagged": 0,
+            "of": 147
+          },
+          "merchant": {
+            "flagged": 0,
+            "of": 656
+          },
+          "organiser": {
+            "flagged": 0,
+            "of": 19
+          },
+          "payroll": {
+            "flagged": 0,
+            "of": 84
+          },
+          "trader": {
+            "flagged": 7,
+            "of": 470
+          }
+        },
+        "by_subgroup": {
+          "victim": {
+            "flagged": 6,
+            "of": 187
+          },
+          "salary_in_window": {
+            "flagged": 5,
+            "of": 892
+          },
+          "salary_and_large_payment": {
+            "flagged": 5,
+            "of": 33
+          }
+        }
+      },
+      "confusion": {
+        "exit": {
+          "coordinator": 11,
+          "collector": 8,
+          "unclassified": 40,
+          "exit": 67,
+          "distributor": 10
+        },
+        "collector": {
+          "exit": 2,
+          "unclassified": 10,
+          "entry": 34,
+          "collector": 7,
+          "coordinator": 13,
+          "distributor": 1
+        },
+        "entry": {
+          "entry": 6,
+          "unclassified": 1
+        },
+        "distributor": {
+          "distributor": 20,
+          "coordinator": 9,
+          "unclassified": 3
+        },
+        "coordinator": {
+          "coordinator": 10
+        }
+      }
+    },
+    "alt_one_mule_evidence_family_alone": {
+      "accuracy_by_true_role": {
+        "coordinator": 1.0,
+        "collector": 0.104,
+        "distributor": 0.625,
+        "entry": 0.857,
+        "exit": 0.596
+      },
+      "correct_of_mules_with_true_role": {
+        "correct": 124,
+        "of": 252
+      },
+      "mules_with_any_role": {
+        "assigned": 256,
+        "of": 310
+      },
+      "false_role_assignments": {
+        "total": 64,
+        "by_persona": {
+          "customer": {
+            "flagged": 47,
+            "of": 7485
+          },
+          "landlord": {
+            "flagged": 0,
+            "of": 147
+          },
+          "merchant": {
+            "flagged": 0,
+            "of": 656
+          },
+          "organiser": {
+            "flagged": 0,
+            "of": 19
+          },
+          "payroll": {
+            "flagged": 0,
+            "of": 84
+          },
+          "trader": {
+            "flagged": 17,
+            "of": 470
+          }
+        },
+        "by_subgroup": {
+          "victim": {
+            "flagged": 7,
+            "of": 187
+          },
+          "salary_in_window": {
+            "flagged": 7,
+            "of": 892
+          },
+          "salary_and_large_payment": {
+            "flagged": 7,
+            "of": 33
+          }
+        }
+      },
+      "confusion": {
+        "exit": {
+          "coordinator": 13,
+          "collector": 8,
+          "unclassified": 24,
+          "exit": 81,
+          "distributor": 10
+        },
+        "collector": {
+          "exit": 2,
+          "unclassified": 10,
+          "entry": 34,
+          "collector": 7,
+          "coordinator": 13,
+          "distributor": 1
+        },
+        "entry": {
+          "entry": 6,
+          "unclassified": 1
+        },
+        "distributor": {
+          "distributor": 20,
+          "coordinator": 9,
+          "unclassified": 3
+        },
+        "coordinator": {
+          "coordinator": 10
+        }
+      }
+    },
+    "alt_rules_count_as_mule_evidence": {
+      "accuracy_by_true_role": {
+        "coordinator": 1.0,
+        "collector": 0.104,
+        "distributor": 0.625,
+        "entry": 0.857,
+        "exit": 0.493
+      },
+      "correct_of_mules_with_true_role": {
+        "correct": 110,
+        "of": 252
+      },
+      "mules_with_any_role": {
+        "assigned": 241,
+        "of": 310
+      },
+      "false_role_assignments": {
+        "total": 171,
+        "by_persona": {
+          "customer": {
+            "flagged": 47,
+            "of": 7485
+          },
+          "landlord": {
+            "flagged": 0,
+            "of": 147
+          },
+          "merchant": {
+            "flagged": 67,
+            "of": 656
+          },
+          "organiser": {
+            "flagged": 4,
+            "of": 19
+          },
+          "payroll": {
+            "flagged": 4,
+            "of": 84
+          },
+          "trader": {
+            "flagged": 49,
+            "of": 470
+          }
+        },
+        "by_subgroup": {
+          "victim": {
+            "flagged": 9,
+            "of": 187
+          },
+          "salary_in_window": {
+            "flagged": 10,
+            "of": 892
+          },
+          "salary_and_large_payment": {
+            "flagged": 9,
+            "of": 33
+          }
+        }
+      },
+      "confusion": {
+        "exit": {
+          "coordinator": 12,
+          "collector": 8,
+          "unclassified": 39,
+          "exit": 67,
+          "distributor": 10
+        },
+        "collector": {
+          "exit": 2,
+          "unclassified": 10,
+          "entry": 34,
+          "collector": 7,
+          "coordinator": 13,
+          "distributor": 1
+        },
+        "entry": {
+          "entry": 6,
+          "unclassified": 1
+        },
+        "distributor": {
+          "distributor": 20,
+          "coordinator": 9,
+          "unclassified": 3
+        },
+        "coordinator": {
+          "coordinator": 10
+        }
+      }
+    }
+  },
+  "consensus": {
+    "v2.0_count_only": {
+      "level_distribution": {
+        "mules": {
+          "none": 17,
+          "weak": 23,
+          "moderate": 60,
+          "strong": 210
+        },
+        "non_mules": {
+          "none": 8131,
+          "weak": 505,
+          "moderate": 218,
+          "strong": 7
+        }
+      },
+      "at_least_moderate": {
+        "precision": 0.5455,
+        "recall": 0.871,
+        "f1": 0.6708,
+        "confusion": {
+          "tp": 270,
+          "fp": 225,
+          "fn": 40,
+          "tn": 8636
+        },
+        "n": 9171,
+        "positives": 310,
+        "prevalence": 0.0338,
+        "flag_rate": 0.054,
+        "false_positives": {
+          "total": 225,
+          "by_persona": {
+            "customer": {
+              "flagged": 91,
+              "of": 7485
+            },
+            "landlord": {
+              "flagged": 2,
+              "of": 147
+            },
+            "merchant": {
+              "flagged": 68,
+              "of": 656
+            },
+            "organiser": {
+              "flagged": 4,
+              "of": 19
+            },
+            "payroll": {
+              "flagged": 4,
+              "of": 84
+            },
+            "trader": {
+              "flagged": 56,
+              "of": 470
+            }
+          },
+          "by_subgroup": {
+            "victim": {
+              "flagged": 16,
+              "of": 187
+            },
+            "salary_in_window": {
+              "flagged": 19,
+              "of": 892
+            },
+            "salary_and_large_payment": {
+              "flagged": 12,
+              "of": 33
+            }
+          }
+        },
+        "per_attack": {
+          "behavioural_drift": 1.0,
+          "circular": 1.0,
+          "cross_channel": 0.8276,
+          "dormant": 0.9,
+          "fan_in": 0.9,
+          "fan_out": 0.7738,
+          "shared_device": 1.0,
+          "smurfing": 0.5517,
+          "velocity_chain": 1.0,
+          "volume_spike": 0.8571
+        }
+      },
+      "at_least_strong": {
+        "precision": 0.9677,
+        "recall": 0.6774,
+        "f1": 0.797,
+        "confusion": {
+          "tp": 210,
+          "fp": 7,
+          "fn": 100,
+          "tn": 8854
+        },
+        "n": 9171,
+        "positives": 310,
+        "prevalence": 0.0338,
+        "flag_rate": 0.0237,
+        "false_positives": {
+          "total": 7,
+          "by_persona": {
+            "customer": {
+              "flagged": 4,
+              "of": 7485
+            },
+            "landlord": {
+              "flagged": 0,
+              "of": 147
+            },
+            "merchant": {
+              "flagged": 0,
+              "of": 656
+            },
+            "organiser": {
+              "flagged": 0,
+              "of": 19
+            },
+            "payroll": {
+              "flagged": 0,
+              "of": 84
+            },
+            "trader": {
+              "flagged": 3,
+              "of": 470
+            }
+          },
+          "by_subgroup": {
+            "victim": {
+              "flagged": 1,
+              "of": 187
+            },
+            "salary_in_window": {
+              "flagged": 1,
+              "of": 892
+            },
+            "salary_and_large_payment": {
+              "flagged": 1,
+              "of": 33
+            }
+          }
+        },
+        "per_attack": {
+          "behavioural_drift": 1.0,
+          "circular": 0.8261,
+          "cross_channel": 0.4483,
+          "dormant": 0.5,
+          "fan_in": 0.7,
+          "fan_out": 0.5238,
+          "shared_device": 0.9615,
+          "smurfing": 0.3448,
+          "velocity_chain": 0.8333,
+          "volume_spike": 0.8571
+        }
+      }
+    },
+    "v2.1_mule_evidence_cap": {
+      "level_distribution": {
+        "mules": {
+          "none": 17,
+          "weak": 24,
+          "moderate": 59,
+          "strong": 210
+        },
+        "non_mules": {
+          "none": 8131,
+          "weak": 686,
+          "moderate": 37,
+          "strong": 7
+        }
+      },
+      "at_least_moderate": {
+        "precision": 0.8594,
+        "recall": 0.8677,
+        "f1": 0.8636,
+        "confusion": {
+          "tp": 269,
+          "fp": 44,
+          "fn": 41,
+          "tn": 8817
+        },
+        "n": 9171,
+        "positives": 310,
+        "prevalence": 0.0338,
+        "flag_rate": 0.0341,
+        "false_positives": {
+          "total": 44,
+          "by_persona": {
+            "customer": {
+              "flagged": 34,
+              "of": 7485
+            },
+            "landlord": {
+              "flagged": 1,
+              "of": 147
+            },
+            "merchant": {
+              "flagged": 0,
+              "of": 656
+            },
+            "organiser": {
+              "flagged": 0,
+              "of": 19
+            },
+            "payroll": {
+              "flagged": 0,
+              "of": 84
+            },
+            "trader": {
+              "flagged": 9,
+              "of": 470
+            }
+          },
+          "by_subgroup": {
+            "victim": {
+              "flagged": 10,
+              "of": 187
+            },
+            "salary_in_window": {
+              "flagged": 9,
+              "of": 892
+            },
+            "salary_and_large_payment": {
+              "flagged": 7,
+              "of": 33
+            }
+          }
+        },
+        "per_attack": {
+          "behavioural_drift": 1.0,
+          "circular": 1.0,
+          "cross_channel": 0.8276,
+          "dormant": 0.9,
+          "fan_in": 0.8,
+          "fan_out": 0.7738,
+          "shared_device": 1.0,
+          "smurfing": 0.5517,
+          "velocity_chain": 1.0,
+          "volume_spike": 0.8571
+        }
+      },
+      "at_least_strong": {
+        "precision": 0.9677,
+        "recall": 0.6774,
+        "f1": 0.797,
+        "confusion": {
+          "tp": 210,
+          "fp": 7,
+          "fn": 100,
+          "tn": 8854
+        },
+        "n": 9171,
+        "positives": 310,
+        "prevalence": 0.0338,
+        "flag_rate": 0.0237,
+        "false_positives": {
+          "total": 7,
+          "by_persona": {
+            "customer": {
+              "flagged": 4,
+              "of": 7485
+            },
+            "landlord": {
+              "flagged": 0,
+              "of": 147
+            },
+            "merchant": {
+              "flagged": 0,
+              "of": 656
+            },
+            "organiser": {
+              "flagged": 0,
+              "of": 19
+            },
+            "payroll": {
+              "flagged": 0,
+              "of": 84
+            },
+            "trader": {
+              "flagged": 3,
+              "of": 470
+            }
+          },
+          "by_subgroup": {
+            "victim": {
+              "flagged": 1,
+              "of": 187
+            },
+            "salary_in_window": {
+              "flagged": 1,
+              "of": 892
+            },
+            "salary_and_large_payment": {
+              "flagged": 1,
+              "of": 33
+            }
+          }
+        },
+        "per_attack": {
+          "behavioural_drift": 1.0,
+          "circular": 0.8261,
+          "cross_channel": 0.4483,
+          "dormant": 0.5,
+          "fan_in": 0.7,
+          "fan_out": 0.5238,
+          "shared_device": 0.9615,
+          "smurfing": 0.3448,
+          "velocity_chain": 0.8333,
+          "volume_spike": 0.8571
+        }
+      }
+    },
+    "alt_drift_and_ew_as_one_family": {
+      "level_distribution": {
+        "mules": {
+          "none": 17,
+          "weak": 23,
+          "moderate": 93,
+          "strong": 177
+        },
+        "non_mules": {
+          "none": 8131,
+          "weak": 543,
+          "moderate": 186,
+          "strong": 1
+        }
+      },
+      "at_least_moderate": {
+        "precision": 0.5908,
+        "recall": 0.871,
+        "f1": 0.704,
+        "confusion": {
+          "tp": 270,
+          "fp": 187,
+          "fn": 40,
+          "tn": 8674
+        },
+        "n": 9171,
+        "positives": 310,
+        "prevalence": 0.0338,
+        "flag_rate": 0.0498,
+        "false_positives": {
+          "total": 187,
+          "by_persona": {
+            "customer": {
+              "flagged": 56,
+              "of": 7485
+            },
+            "landlord": {
+              "flagged": 1,
+              "of": 147
+            },
+            "merchant": {
+              "flagged": 68,
+              "of": 656
+            },
+            "organiser": {
+              "flagged": 4,
+              "of": 19
+            },
+            "payroll": {
+              "flagged": 4,
+              "of": 84
+            },
+            "trader": {
+              "flagged": 54,
+              "of": 470
+            }
+          },
+          "by_subgroup": {
+            "victim": {
+              "flagged": 13,
+              "of": 187
+            },
+            "salary_in_window": {
+              "flagged": 19,
+              "of": 892
+            },
+            "salary_and_large_payment": {
+              "flagged": 12,
+              "of": 33
+            }
+          }
+        },
+        "per_attack": {
+          "behavioural_drift": 1.0,
+          "circular": 1.0,
+          "cross_channel": 0.8276,
+          "dormant": 0.9,
+          "fan_in": 0.9,
+          "fan_out": 0.7738,
+          "shared_device": 1.0,
+          "smurfing": 0.5517,
+          "velocity_chain": 1.0,
+          "volume_spike": 0.8571
+        }
+      },
+      "at_least_strong": {
+        "precision": 0.9944,
+        "recall": 0.571,
+        "f1": 0.7254,
+        "confusion": {
+          "tp": 177,
+          "fp": 1,
+          "fn": 133,
+          "tn": 8860
+        },
+        "n": 9171,
+        "positives": 310,
+        "prevalence": 0.0338,
+        "flag_rate": 0.0194,
+        "false_positives": {
+          "total": 1,
+          "by_persona": {
+            "customer": {
+              "flagged": 1,
+              "of": 7485
+            },
+            "landlord": {
+              "flagged": 0,
+              "of": 147
+            },
+            "merchant": {
+              "flagged": 0,
+              "of": 656
+            },
+            "organiser": {
+              "flagged": 0,
+              "of": 19
+            },
+            "payroll": {
+              "flagged": 0,
+              "of": 84
+            },
+            "trader": {
+              "flagged": 0,
+              "of": 470
+            }
+          },
+          "by_subgroup": {
+            "victim": {
+              "flagged": 0,
+              "of": 187
+            },
+            "salary_in_window": {
+              "flagged": 0,
+              "of": 892
+            },
+            "salary_and_large_payment": {
+              "flagged": 0,
+              "of": 33
+            }
+          }
+        },
+        "per_attack": {
+          "behavioural_drift": 1.0,
+          "circular": 0.7391,
+          "cross_channel": 0.3448,
+          "dormant": 0.5,
+          "fan_in": 0.7,
+          "fan_out": 0.2976,
+          "shared_device": 0.9231,
+          "smurfing": 0.3103,
+          "velocity_chain": 0.7222,
+          "volume_spike": 0.8571
+        }
+      }
+    },
+    "alt_one_change_family_and_cap": {
+      "level_distribution": {
+        "mules": {
+          "none": 17,
+          "weak": 24,
+          "moderate": 92,
+          "strong": 177
+        },
+        "non_mules": {
+          "none": 8131,
+          "weak": 686,
+          "moderate": 43,
+          "strong": 1
+        }
+      },
+      "at_least_moderate": {
+        "precision": 0.8594,
+        "recall": 0.8677,
+        "f1": 0.8636,
+        "confusion": {
+          "tp": 269,
+          "fp": 44,
+          "fn": 41,
+          "tn": 8817
+        },
+        "n": 9171,
+        "positives": 310,
+        "prevalence": 0.0338,
+        "flag_rate": 0.0341,
+        "false_positives": {
+          "total": 44,
+          "by_persona": {
+            "customer": {
+              "flagged": 34,
+              "of": 7485
+            },
+            "landlord": {
+              "flagged": 1,
+              "of": 147
+            },
+            "merchant": {
+              "flagged": 0,
+              "of": 656
+            },
+            "organiser": {
+              "flagged": 0,
+              "of": 19
+            },
+            "payroll": {
+              "flagged": 0,
+              "of": 84
+            },
+            "trader": {
+              "flagged": 9,
+              "of": 470
+            }
+          },
+          "by_subgroup": {
+            "victim": {
+              "flagged": 10,
+              "of": 187
+            },
+            "salary_in_window": {
+              "flagged": 9,
+              "of": 892
+            },
+            "salary_and_large_payment": {
+              "flagged": 7,
+              "of": 33
+            }
+          }
+        },
+        "per_attack": {
+          "behavioural_drift": 1.0,
+          "circular": 1.0,
+          "cross_channel": 0.8276,
+          "dormant": 0.9,
+          "fan_in": 0.8,
+          "fan_out": 0.7738,
+          "shared_device": 1.0,
+          "smurfing": 0.5517,
+          "velocity_chain": 1.0,
+          "volume_spike": 0.8571
+        }
+      },
+      "at_least_strong": {
+        "precision": 0.9944,
+        "recall": 0.571,
+        "f1": 0.7254,
+        "confusion": {
+          "tp": 177,
+          "fp": 1,
+          "fn": 133,
+          "tn": 8860
+        },
+        "n": 9171,
+        "positives": 310,
+        "prevalence": 0.0338,
+        "flag_rate": 0.0194,
+        "false_positives": {
+          "total": 1,
+          "by_persona": {
+            "customer": {
+              "flagged": 1,
+              "of": 7485
+            },
+            "landlord": {
+              "flagged": 0,
+              "of": 147
+            },
+            "merchant": {
+              "flagged": 0,
+              "of": 656
+            },
+            "organiser": {
+              "flagged": 0,
+              "of": 19
+            },
+            "payroll": {
+              "flagged": 0,
+              "of": 84
+            },
+            "trader": {
+              "flagged": 0,
+              "of": 470
+            }
+          },
+          "by_subgroup": {
+            "victim": {
+              "flagged": 0,
+              "of": 187
+            },
+            "salary_in_window": {
+              "flagged": 0,
+              "of": 892
+            },
+            "salary_and_large_payment": {
+              "flagged": 0,
+              "of": 33
+            }
+          }
+        },
+        "per_attack": {
+          "behavioural_drift": 1.0,
+          "circular": 0.7391,
+          "cross_channel": 0.3448,
+          "dormant": 0.5,
+          "fan_in": 0.7,
+          "fan_out": 0.2976,
+          "shared_device": 0.9231,
+          "smurfing": 0.3103,
+          "velocity_chain": 0.7222,
+          "volume_spike": 0.8571
+        }
+      }
+    },
+    "alt_cap_with_rules_as_mule_evidence": {
+      "level_distribution": {
+        "mules": {
+          "none": 17,
+          "weak": 23,
+          "moderate": 60,
+          "strong": 210
+        },
+        "non_mules": {
+          "none": 8131,
+          "weak": 543,
+          "moderate": 180,
+          "strong": 7
+        }
+      },
+      "at_least_moderate": {
+        "precision": 0.5908,
+        "recall": 0.871,
+        "f1": 0.704,
+        "confusion": {
+          "tp": 270,
+          "fp": 187,
+          "fn": 40,
+          "tn": 8674
+        },
+        "n": 9171,
+        "positives": 310,
+        "prevalence": 0.0338,
+        "flag_rate": 0.0498,
+        "false_positives": {
+          "total": 187,
+          "by_persona": {
+            "customer": {
+              "flagged": 56,
+              "of": 7485
+            },
+            "landlord": {
+              "flagged": 1,
+              "of": 147
+            },
+            "merchant": {
+              "flagged": 68,
+              "of": 656
+            },
+            "organiser": {
+              "flagged": 4,
+              "of": 19
+            },
+            "payroll": {
+              "flagged": 4,
+              "of": 84
+            },
+            "trader": {
+              "flagged": 54,
+              "of": 470
+            }
+          },
+          "by_subgroup": {
+            "victim": {
+              "flagged": 13,
+              "of": 187
+            },
+            "salary_in_window": {
+              "flagged": 19,
+              "of": 892
+            },
+            "salary_and_large_payment": {
+              "flagged": 12,
+              "of": 33
+            }
+          }
+        },
+        "per_attack": {
+          "behavioural_drift": 1.0,
+          "circular": 1.0,
+          "cross_channel": 0.8276,
+          "dormant": 0.9,
+          "fan_in": 0.9,
+          "fan_out": 0.7738,
+          "shared_device": 1.0,
+          "smurfing": 0.5517,
+          "velocity_chain": 1.0,
+          "volume_spike": 0.8571
+        }
+      },
+      "at_least_strong": {
+        "precision": 0.9677,
+        "recall": 0.6774,
+        "f1": 0.797,
+        "confusion": {
+          "tp": 210,
+          "fp": 7,
+          "fn": 100,
+          "tn": 8854
+        },
+        "n": 9171,
+        "positives": 310,
+        "prevalence": 0.0338,
+        "flag_rate": 0.0237,
+        "false_positives": {
+          "total": 7,
+          "by_persona": {
+            "customer": {
+              "flagged": 4,
+              "of": 7485
+            },
+            "landlord": {
+              "flagged": 0,
+              "of": 147
+            },
+            "merchant": {
+              "flagged": 0,
+              "of": 656
+            },
+            "organiser": {
+              "flagged": 0,
+              "of": 19
+            },
+            "payroll": {
+              "flagged": 0,
+              "of": 84
+            },
+            "trader": {
+              "flagged": 3,
+              "of": 470
+            }
+          },
+          "by_subgroup": {
+            "victim": {
+              "flagged": 1,
+              "of": 187
+            },
+            "salary_in_window": {
+              "flagged": 1,
+              "of": 892
+            },
+            "salary_and_large_payment": {
+              "flagged": 1,
+              "of": 33
+            }
+          }
+        },
+        "per_attack": {
+          "behavioural_drift": 1.0,
+          "circular": 0.8261,
+          "cross_channel": 0.4483,
+          "dormant": 0.5,
+          "fan_in": 0.7,
+          "fan_out": 0.5238,
+          "shared_device": 0.9615,
+          "smurfing": 0.3448,
+          "velocity_chain": 0.8333,
+          "volume_spike": 0.8571
+        }
+      }
+    }
+  },
+  "family_correlation_phi": {
+    "all": {
+      "rules": {
+        "rules": 1.0,
+        "random_forest": 0.259,
+        "gnn": 0.251,
+        "early_warning": 0.44,
+        "drift": 0.252,
+        "pattern_memory": 0.208
+      },
+      "random_forest": {
+        "rules": 0.259,
+        "random_forest": 1.0,
+        "gnn": 0.888,
+        "early_warning": 0.531,
+        "drift": 0.71,
+        "pattern_memory": 0.589
+      },
+      "gnn": {
+        "rules": 0.251,
+        "random_forest": 0.888,
+        "gnn": 1.0,
+        "early_warning": 0.519,
+        "drift": 0.673,
+        "pattern_memory": 0.571
+      },
+      "early_warning": {
+        "rules": 0.44,
+        "random_forest": 0.531,
+        "gnn": 0.519,
+        "early_warning": 1.0,
+        "drift": 0.597,
+        "pattern_memory": 0.484
+      },
+      "drift": {
+        "rules": 0.252,
+        "random_forest": 0.71,
+        "gnn": 0.673,
+        "early_warning": 0.597,
+        "drift": 1.0,
+        "pattern_memory": 0.558
+      },
+      "pattern_memory": {
+        "rules": 0.208,
+        "random_forest": 0.589,
+        "gnn": 0.571,
+        "early_warning": 0.484,
+        "drift": 0.558,
+        "pattern_memory": 1.0
+      }
+    },
+    "non_mules": {
+      "rules": {
+        "rules": 1.0,
+        "random_forest": 0.02,
+        "gnn": 0.006,
+        "early_warning": 0.357,
+        "drift": 0.071,
+        "pattern_memory": 0.028
+      },
+      "random_forest": {
+        "rules": 0.02,
+        "random_forest": 1.0,
+        "gnn": 0.066,
+        "early_warning": 0.059,
+        "drift": 0.224,
+        "pattern_memory": 0.06
+      },
+      "gnn": {
+        "rules": 0.006,
+        "random_forest": 0.066,
+        "gnn": 1.0,
+        "early_warning": 0.03,
+        "drift": 0.114,
+        "pattern_memory": 0.083
+      },
+      "early_warning": {
+        "rules": 0.357,
+        "random_forest": 0.059,
+        "gnn": 0.03,
+        "early_warning": 1.0,
+        "drift": 0.349,
+        "pattern_memory": 0.201
+      },
+      "drift": {
+        "rules": 0.071,
+        "random_forest": 0.224,
+        "gnn": 0.114,
+        "early_warning": 0.349,
+        "drift": 1.0,
+        "pattern_memory": 0.248
+      },
+      "pattern_memory": {
+        "rules": 0.028,
+        "random_forest": 0.06,
+        "gnn": 0.083,
+        "early_warning": 0.201,
+        "drift": 0.248,
+        "pattern_memory": 1.0
+      }
+    },
+    "mules": {
+      "rules": {
+        "rules": 1.0,
+        "random_forest": 0.259,
+        "gnn": 0.178,
+        "early_warning": 0.479,
+        "drift": 0.347,
+        "pattern_memory": 0.246
+      },
+      "random_forest": {
+        "rules": 0.259,
+        "random_forest": 1.0,
+        "gnn": 0.518,
+        "early_warning": 0.475,
+        "drift": 0.622,
+        "pattern_memory": 0.365
+      },
+      "gnn": {
+        "rules": 0.178,
+        "random_forest": 0.518,
+        "gnn": 1.0,
+        "early_warning": 0.344,
+        "drift": 0.386,
+        "pattern_memory": 0.225
+      },
+      "early_warning": {
+        "rules": 0.479,
+        "random_forest": 0.475,
+        "gnn": 0.344,
+        "early_warning": 1.0,
+        "drift": 0.598,
+        "pattern_memory": 0.482
+      },
+      "drift": {
+        "rules": 0.347,
+        "random_forest": 0.622,
+        "gnn": 0.386,
+        "early_warning": 0.598,
+        "drift": 1.0,
+        "pattern_memory": 0.439
+      },
+      "pattern_memory": {
+        "rules": 0.246,
+        "random_forest": 0.365,
+        "gnn": 0.225,
+        "early_warning": 0.482,
+        "drift": 0.439,
+        "pattern_memory": 1.0
+      }
+    }
+  },
+  "combinations_without_mule_evidence": {
+    "rules + early_warning": {
+      "mules": 0,
+      "non_mules": 121
+    },
+    "early_warning + drift": {
+      "mules": 0,
+      "non_mules": 38
+    },
+    "rules + early_warning + drift": {
+      "mules": 1,
+      "non_mules": 13
+    },
+    "rules + drift": {
+      "mules": 0,
+      "non_mules": 9
+    }
+  },
+  "rules_in_use": {
+    "roles": "roles-v2.1",
+    "consensus": "consensus-v2.1",
+    "mule_evidence_families": [
+      "external",
+      "gnn",
+      "pattern_memory",
+      "random_forest",
+      "ringwatch"
+    ]
+  }
+}

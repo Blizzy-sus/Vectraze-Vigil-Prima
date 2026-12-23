@@ -1,0 +1,115 @@
+/* Vigil design tokens v5 — "operations center" (docs/DESIGN_SYSTEM.md §v5).
+   Light field, white soft cards (20 px radius, soft shadow), pill navigation and buttons, near-black primary,
+   mint/aqua accent for active states, dark highlight cards for the live network. Hue still encodes STATUS;
+   the mint accent never means "safe". Inter (UI) + IBM Plex Mono (identifiers and figures). */
+:root {
+  color-scheme: light;
+
+  /* field + surfaces */
+  --bg-0: #eef1f3;
+  --bg-1: #f3f5f7;
+  --bg-2: #e6eaee;
+  --bg: var(--bg-0);
+  --bg-side: #ffffff;
+  --surface: #ffffff;
+  --surface-2: #f5f7f9;
+  --surface-3: #eceff3;
+  --surface-hi: #e8f8f4;
+  --surface-strong: #f6f8fa;
+  --surface-deep: #0f1418;
+  --line: #e6e9ee;
+  --line-2: #d9dee5;
+  --line-3: #c3cad3;
+
+  /* ink */
+  --ink: #0f1419;
+  --ink-2: #3c4652;
+  --ink-3: #69737f;
+  --ink-4: #9aa3ae;
+
+  /* interaction: near-black primary (reference pills), mint for active / selected */
+  --accent: #0f1419;
+  --accent-strong: #0f1419;
+  --accent-ink: #ffffff;
+  --mint: #4fd6b8;
+  --mint-2: #8fe9d5;
+  --mint-soft: #e3f8f2;
+  --mint-ink: #0b3d33;
+  --accent-soft: #e3f8f2;
+  --accent-line: #8fe9d5;
+  --link: #127a66;
+  --focus: #2fbfa0;
+  --warning: #c98a0e;
+  --danger: #e0473d;
+  --ok: #1f9f7f;
+
+  /* risk / decision status scale (pills, bars, tiers) */
+  --st-normal: #6b7a8f;
+  --st-watch: #d1950f;
+  --st-high: #e0742c;
+  --st-critical: #e0473d;
+  --st-held: #7a6be0;
+  --st-fraud: #c22a45;
+  --st-normal-bg: #eef1f5;
+  --st-watch-bg: #fdf3dc;
+  --st-high-bg: #fdebe0;
+  --st-critical-bg: #fde6e4;
+  --st-held-bg: #efedfc;
+  --st-fraud-bg: #fbe3e8;
+  --st-unknown: #8a939e;
+
+  /* live account status scale (3D universe, streams) */
+  --as-normal: #5f86b8;
+  --as-idle: #9aa6b4;
+  --as-new: #34b5d6;
+  --as-early: #d1950f;
+  --as-flagged: #e0473d;
+  --as-held: #7a6be0;
+  --as-fraud: #c22a45;
+  --as-external: #8a939e;
+
+  /* charts */
+  --ch-teal: rgba(47, 191, 160, 0.9);
+  --ch-amber: rgba(209, 149, 15, 0.9);
+  --ch-red: rgba(224, 71, 61, 0.9);
+  --ch-magenta: rgba(122, 107, 224, 0.9);
+  --ch-blue: rgba(52, 140, 230, 0.9);
+  --ch-grey: rgba(107, 122, 143, 0.55);
+
+  /* typography */
+  --font-ui: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --font-data: "IBM Plex Mono", ui-monospace, "Cascadia Mono", Consolas, monospace;
+  --fs-xs: 11px;
+  --fs-sm: 12px;
+  --fs-md: 13px;
+  --fs-base: 13.5px;
+  --fs-lg: 16px;
+  --fs-xl: 30px;
+  --fs-num: 26px;
+
+  /* spacing, radii, depth */
+  --s1: 2px; --s2: 4px; --s3: 6px; --s4: 8px; --s5: 12px; --s6: 16px; --s7: 20px; --s8: 28px;
+  --row-h: 40px;
+  --r1: 8px; --r2: 10px; --r3: 14px; --r4: 20px; --r5: 24px;
+  --shadow: 0 1px 2px rgba(15, 20, 25, 0.04), 0 6px 18px rgba(15, 20, 25, 0.05);
+  --shadow-pop: 0 18px 48px rgba(15, 20, 25, 0.16);
+  --glow: none;
+  --side-w: 0px;
+  --strip-h: 64px;
+  --canvas: #0c1115;
+}
+
+/* Dark variant (toggle) — same structure on a graphite field. */
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg-0: #0d1015; --bg-1: #0f1218; --bg-2: #12161d; --bg: var(--bg-0); --bg-side: #12161d;
+  --surface: #161b22; --surface-2: #1b212a; --surface-3: #222a34; --surface-hi: #15302a;
+  --surface-strong: #131820; --surface-deep: #0a0d11;
+  --line: #242b35; --line-2: #2e3743; --line-3: #3c4757;
+  --ink: #e6e9ee; --ink-2: #b6bec9; --ink-3: #8891a0; --ink-4: #5f6878;
+  --accent: #e6e9ee; --accent-strong: #e6e9ee; --accent-ink: #0d1015;
+  --mint-soft: #15302a; --mint-ink: #c4f5e8; --accent-soft: #15302a; --accent-line: #2b6d5e; --link: #6fe0c6;
+  --st-normal-bg: rgba(133, 147, 168, 0.14); --st-watch-bg: rgba(209, 149, 15, 0.16); --st-high-bg: rgba(224, 116, 44, 0.16);
+  --st-critical-bg: rgba(224, 71, 61, 0.16); --st-held-bg: rgba(122, 107, 224, 0.18); --st-fraud-bg: rgba(194, 42, 69, 0.2);
+  --shadow: 0 1px 2px rgba(0, 0, 0, 0.3); --shadow-pop: 0 18px 48px rgba(0, 0, 0, 0.5);
+}
